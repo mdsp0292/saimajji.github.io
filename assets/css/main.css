@@ -1,0 +1,105 @@
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background: #060f18;
+    color: #222;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.3rem;
+}
+
+h2 {
+    font-size: 1.1rem;
+    color: #666;
+    font-weight: normal;
+    margin-bottom: 1.5rem;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+    text-align: left;
+}
+
+.service-box {
+    background: #f3f4f6;
+    border-radius: 0.8rem;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-4px);
+}
+
+.service-box h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    color: #111;
+    margin-bottom: 0.5rem;
+}
+
+.service-box p {
+    font-size: 0.9rem;
+    margin: 0;
+    color: #555;
+}
+
+a {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: #0070f3;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.contact-links {
+    margin-top: 1.5rem;
+}
+
+.contact-links a {
+    display: inline-block;
+    margin: 0.5rem 0.5rem 0 0.5rem;
+    color: #0070f3;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-links a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #666;
+}
